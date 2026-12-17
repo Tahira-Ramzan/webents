@@ -1,0 +1,97 @@
+{
+  "business": {
+    "name": "Webent",
+    "legalName": "Webent",
+    "logoWordmark": "/brand/webent-wordmark-transparent.png",
+    "logoSquare": "/brand/webent-mark-512.png",
+    "email": "webentstudio@gmail.com",
+    "whatsapp": {
+      "countryCode": "92",
+      "nationalNumber": "3704527722",
+      "display": "0370 4527722"
+    },
+    "logoOriginal": "/brand/webent-wordmark.png"
+  },
+  "currency": {
+    "code": "PKR",
+    "locale": "en-PK"
+  },
+  "services": [
+    {
+      "id": "section-redesign",
+      "name": "Section Redesign",
+      "price": 1111,
+      "summary": "Redesign one section of an existing website.",
+      "description": "Redesign exactly one existing website section, such as a hero, pricing or contact section.",
+      "visual": "landing",
+      "index": "01",
+      "registrationFee": 500,
+      "wasPrice": 1111
+    },
+    {
+      "id": "landing-page",
+      "name": "Landing Page Design",
+      "price": 9977,
+      "summary": "One page with up to 5 content sections, focused on one offer or action.",
+      "description": "Design or redesign one landing page with up to five content sections, focused on one offer or action.",
+      "visual": "landing",
+      "index": "02",
+      "registrationFee": 500,
+      "wasPrice": 9977
+    },
+    {
+      "id": "one-page-website",
+      "name": "One-Page Website Design",
+      "price": 15555,
+      "summary": "One scrolling page with up to 8 content sections.",
+      "description": "Design or redesign one scrolling website page with up to eight content sections presenting the business and its services.",
+      "visual": "one-page",
+      "index": "03",
+      "registrationFee": 1000,
+      "wasPrice": 15555
+    },
+    {
+      "id": "multi-page-website",
+      "name": "Multi-Page Website Design",
+      "price": 33399,
+      "summary": "Up to 5 separate pages, with up to 6 content sections per page.",
+      "description": "Design or redesign up to five separate website pages, with up to six content sections per page.",
+      "visual": "multi-page",
+      "index": "04",
+      "registrationFee": 3000,
+      "wasPrice": 33399
+    },
+    {
+      "id": "web-app-design",
+      "name": "Web App Interface Design",
+      "price": 80999,
+      "summary": "Up to 5 distinct app screens; interface design only.",
+      "description": "Design or redesign up to five distinct app screens, such as a login, dashboard, profile, settings or form screen. Coding and app functionality are not included.",
+      "visual": "multi-page",
+      "index": "05",
+      "registrationFee": 5000,
+      "wasPrice": 80999
+    }
+  ],
+  "offer": {
+    "enabled": false,
+    "label": "80% off",
+    "discountPercent": 80,
+    "mode": "rolling",
+    "cycleHours": 24,
+    "cycleAnchor": "2026-01-01T00:00:00Z",
+    "endsAt": "2026-11-07T06:41:23Z",
+    "note": "Design price plus a separate non-refundable registration fee."
+  },
+  "includes": {
+    "domain": "Desktop + mobile layouts",
+    "hosting": "One revision round",
+    "summary": "Every plan includes desktop and mobile layouts, one revision round, an editable design file and exported images or PDF.",
+    "boundary": "Design only: coding, publishing, domains, hosting, databases and functional app features are not included.",
+    "items": [
+      "Desktop + mobile layouts",
+      "One revision round",
+      "Design only \u2014 no coding or publishing"
+    ]
+  }
+}
